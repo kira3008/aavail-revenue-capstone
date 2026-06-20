@@ -1,0 +1,7 @@
+.git
+__pycache__/
+*.pyc
+data/cs-train/*.json
+models/*.joblib
+logs/*.log
+notebooks/.ipynb_checkpoints

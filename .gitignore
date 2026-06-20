@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+data/cs-train/*.json
+models/*.joblib
+logs/*.log
+.ipynb_checkpoints/
+.DS_Store
+venv/
+.env
